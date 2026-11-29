@@ -48,6 +48,9 @@
   .logo span{color:var(--lua)}
   nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-weight:500;font-size:15px}
   nav a{text-decoration:none;opacity:.9}
+  nav li a{white-space:nowrap}
+  @media (min-width:761px){ nav ul{gap:18px} }
+  @media (min-width:761px) and (max-width:1320px){ nav ul{gap:12px;font-size:14px} .logo{font-size:20px} }
   nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
   .nut-menu{display:none;background:none;border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-size:15px}
   @media (max-width:760px){
@@ -116,6 +119,27 @@
   .gia-tri p{margin:0;color:var(--chu-phu)}
   @media (max-width:760px){ .gia-tri{grid-template-columns:1fr;gap:28px} }
 
+
+
+  /* ===== Mô hình 3 Cùng ===== */
+  .ba-cung{padding-top:24px!important}
+  .khau-hieu{display:inline-block;background:var(--lua);color:#16213E;font-weight:800;padding:6px 16px;border-radius:999px;margin:0 0 18px;font-size:16px}
+  .luoi-3cung{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .the-3cung{background:var(--the);border:3px solid var(--men-lam);border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
+  .the-3cung .bieu-tuong{font-size:40px;line-height:1}
+  .the-3cung h3{font-size:22px;margin:0;font-weight:800}
+  .the-3cung p{margin:0;color:var(--chu-phu)}
+  .the-3cung ul{list-style:none;margin:auto 0 0;padding:10px 0 0;display:grid;gap:6px;border-top:1px dashed var(--men-lam)}
+  .the-3cung ul a{font-weight:700;text-decoration:none;color:var(--men-lam)}
+  :root[data-theme="dark"] .the-3cung ul a{color:var(--lua)}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .the-3cung ul a{color:var(--lua)} }
+  .the-3cung ul a:hover{text-decoration:underline}
+  .o-tro-ly{margin-top:26px;background:var(--lam-nhat);border-radius:24px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+  .o-tro-ly h3{margin:0 0 4px;font-size:20px}
+  .o-tro-ly p{margin:0;color:var(--chu-phu);max-width:34em}
+  .o-tro-ly .nut{background:var(--men-lam);color:#fff}
+  .nhan-tru-cot{display:inline-block;font-size:13px;font-weight:800;padding:4px 14px;border-radius:999px;background:var(--lua);color:#16213E;margin:0 0 12px;text-decoration:none}
+  @media (max-width:760px){ .luoi-3cung{grid-template-columns:1fr} }
 
   /* Bài viết */
   .bai-viet{background:var(--lam-nhat)}
@@ -479,6 +503,7 @@
       <button class="nut-menu" aria-expanded="false" aria-controls="menu">Menu</button>
       <ul id="menu">
         <li><a href="#vi-sao">Vì sao</a></li>
+        <li><a href="#ba-cung">3 Cùng</a></li>
         <li><a href="#bai-viet">Bài viết</a></li>
         <li><a href="#infographic">Infographic</a></li>
         <li><a href="#video">Video</a></li>
@@ -500,9 +525,11 @@
     <div>
       <p class="ghi-tay tay">Tối nay nhà mình ăn gì?</p>
       <h1>Về ăn cơm nhà</h1>
+      <p class="khau-hieu">Tắt màn hình – Bật đèn bếp</p>
       <p class="dan">Chiến dịch của học sinh Trường THPT Đức Linh, mời các bạn giữ lại một bữa cơm mỗi ngày để ngồi cùng gia đình, cất điện thoại và kể nhau nghe chuyện hôm nay.</p>
       <div class="cac-nut">
         <a class="nut nut-chinh" href="#thu-thach">Tham gia thử thách</a>
+        <a class="nut nut-vien" href="#ba-cung">Gợi ý 3 Cùng cho em</a>
         <a class="nut nut-vien" href="#khao-sat">Làm khảo sát</a>
       </div>
     </div>
@@ -579,6 +606,51 @@
         <h3>Hiểu cha mẹ hơn</h3>
         <p>Mỗi món ăn trên mâm là thời gian và sự chăm chút của người nấu, điều dễ bị bỏ qua khi mắt còn dán vào màn hình.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MÔ HÌNH 3 CÙNG ===== -->
+<section class="phan ba-cung" id="ba-cung">
+  <div class="khung">
+    <h2>Mô hình “3 Cùng”</h2>
+    <p class="mo-dau">Cùng ăn – Cùng nấu – Cùng trò chuyện. Ba việc nhỏ, làm được ngay trong bữa cơm nhà mình. Mỗi hoạt động trên trang này đều thuộc một trong ba trụ cột.</p>
+    <div class="luoi-3cung">
+      <div class="the-3cung">
+        <span class="bieu-tuong" aria-hidden="true">🍚</span>
+        <h3>Cùng ăn</h3>
+        <p>Sắp xếp ăn cùng gia đình khi điều kiện cho phép, cất điện thoại khỏi mâm cơm.</p>
+        <ul>
+          <li><a href="#tro-choi">→ Trò chơi “Cất điện thoại khỏi mâm”</a></li>
+          <li><a href="#loi-hua">→ Lời hứa nhỏ cho tuần này</a></li>
+        </ul>
+      </div>
+      <div class="the-3cung">
+        <span class="bieu-tuong" aria-hidden="true">🥬</span>
+        <h3>Cùng nấu</h3>
+        <p>Chia sẻ việc chuẩn bị, nấu nướng và dọn dẹp bữa cơm cùng người thân.</p>
+        <ul>
+          <li><a href="#thuc-don">→ Thực đơn cơm nhà cả tuần</a></li>
+          <li><a href="#thu-thach">→ Thử thách “Vào bếp cùng mẹ”</a></li>
+        </ul>
+      </div>
+      <div class="the-3cung">
+        <span class="bieu-tuong" aria-hidden="true">💬</span>
+        <h3>Cùng trò chuyện</h3>
+        <p>Hỏi han, lắng nghe, chia sẻ chuyện học tập, bạn bè với cha mẹ.</p>
+        <ul>
+          <li><a href="#bai-viet">→ Bài viết</a></li>
+          <li><a href="#infographic">→ Infographic</a></li>
+          <li><a href="#loi-hua">→ Lời hứa nhỏ cho tuần này</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="o-tro-ly">
+      <div>
+        <h3>Chưa biết bắt đầu từ đâu?</h3>
+        <p>Chọn tình huống của em (học thêm về muộn, hay dùng điện thoại khi ăn, ngại vào bếp…) để nhận gợi ý “3 Cùng” vừa sức.</p>
+      </div>
+      <a class="nut" href="tro-ly-3-cung.html">Mở Trợ lý 3 Cùng</a>
     </div>
   </div>
 </section>
@@ -951,6 +1023,7 @@
 <!-- ===== THỰC ĐƠN CẢ TUẦN ===== -->
 <section class="phan thuc-don" id="thuc-don">
   <div class="khung">
+    <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng nấu</a>
     <h2>Thực đơn cơm nhà cả tuần</h2>
     <p class="mo-dau">Cùng bố mẹ lên mâm cơm tối cho 7 ngày: mỗi mâm một món chính, một món canh, một món rau. Trang tự tính dinh dưỡng và lập sẵn danh sách đi chợ. Thực đơn chỉ lưu trên máy của bạn.</p>
     <div class="td-dk">
@@ -983,6 +1056,7 @@
   <div class="khung">
     <div class="thu-thach-tren">
       <div>
+        <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng nấu</a>
         <h2>Thử thách "Vào bếp cùng mẹ"</h2>
         <p class="mo-dau" style="margin-bottom:24px">Không cần nấu ngon, chỉ cần nấu cùng nhau.</p>
         <ol class="luat">
@@ -1046,6 +1120,7 @@
 <section class="phan tro-choi" id="tro-choi">
   <div class="khung">
     <div>
+      <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng ăn</a>
       <h2>Trò chơi: Cất điện thoại khỏi mâm</h2>
       <p class="mo-dau" style="margin-bottom:20px">Điện thoại cứ thi nhau “mọc” lên giữa mâm cơm. Bạn có 30 giây để cất hết chúng đi, nhưng nhớ đừng làm đổ bát cơm của cả nhà!</p>
       <ul class="luat">
@@ -1070,6 +1145,7 @@
 <!-- ===== LỜI HỨA ===== -->
 <section class="phan loi-hua" id="loi-hua">
   <div class="khung">
+    <a class="nhan-tru-cot" href="#ba-cung">Cùng ăn – Cùng nấu – Cùng trò chuyện</a>
     <h2>Lời hứa nhỏ cho tuần này</h2>
     <p class="mo-dau">Chọn những việc bạn sẽ làm trong bữa cơm tối nay. Lựa chọn chỉ lưu trên máy của bạn.</p>
     <ul class="danh-sach-hua" id="danh-sach-hua">

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trợ lý 3 Cùng | Cơm nhà – THPT Đức Linh</title>
+<meta name="description" content="Chọn tình huống của em, nhận gợi ý Cùng ăn – Cùng nấu – Cùng trò chuyện. Gợi ý do nhóm nghiên cứu đề tài Cơm nhà biên soạn.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍚</text></svg>">
+<style>
+:root{--men-lam:#1D3A8A;--muc:#16213E;--nen:#FAFAF7;--lam-nhat:#DCE6F7;--lua:#E9B233;--chu-phu:#4A5670;--the:#fff}
+@media (prefers-color-scheme:dark){:root{--muc:#EEF1F8;--nen:#10172B;--lam-nhat:#1E2A4A;--chu-phu:#AEB8CE;--the:#172039}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--nen);color:var(--muc);font:17px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:820px;margin:24px auto;padding:0 16px}
+header{background:var(--men-lam);color:#fff;border-radius:24px 24px 0 0;padding:26px 28px}
+header small{letter-spacing:.08em;opacity:.85}
+h1{margin:4px 0 6px;font-size:32px;line-height:1.15}
+header p{margin:0;color:#DCE6F7}
+.panel{background:var(--the);padding:24px 28px;border:3px solid var(--men-lam);border-top:0;border-radius:0 0 24px 24px}
+.notice{font-size:14px;color:var(--chu-phu);background:var(--lam-nhat);padding:12px 14px;border-radius:12px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}
+button{font:inherit;cursor:pointer}
+.chon{border:2px solid var(--lam-nhat);border-radius:14px;padding:12px 14px;background:var(--the);color:var(--muc);text-align:left;font-weight:600}
+.chon:hover,.chon:focus-visible{border-color:var(--men-lam)}
+.chon.active{background:var(--lam-nhat);border-color:var(--men-lam)}
+:focus-visible{outline:3px solid var(--lua);outline-offset:2px}
+.bubble{background:var(--lam-nhat);padding:16px 18px;border-radius:16px;margin:16px 0}
+.user{background:#FFF4D6;color:#16213E}
+.action{padding:10px 0;border-bottom:1px dashed var(--men-lam)}
+.action strong{display:block}
+.task{background:#FFF4D6;color:#16213E;border-radius:12px;padding:12px 14px;margin-top:12px;font-weight:600}
+.lien-ket{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lien-ket a{display:inline-block;background:var(--men-lam);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:8px 14px;border-radius:999px}
+.lien-ket a:hover{background:#2A4CA8}
+.primary{display:block;width:100%;margin-top:12px;background:var(--lua);color:#16213E;border:0;border-radius:999px;padding:14px;font-weight:800;text-align:center}
+.primary:hover{background:#F4C659}
+.ho-tro{margin:18px 0 0;font-size:15px;border-left:4px solid var(--lua);padding:8px 12px;background:var(--lam-nhat);border-radius:0 12px 12px 0}
+details{margin-top:16px;color:var(--chu-phu);font-size:15px}
+summary{cursor:pointer;font-weight:700;color:var(--muc)}
+footer{text-align:center;font-size:15px;color:var(--chu-phu);margin:22px 0 32px}
+.khau-hieu{display:inline-block;background:var(--lua);color:#16213E;font-weight:800;padding:4px 14px;border-radius:999px;margin-bottom:10px}
+.ve-trang{display:inline-block;margin-top:10px;color:var(--men-lam);font-weight:700}
+@media (prefers-color-scheme:dark){.ve-trang{color:var(--lua)}}
+@media(max-width:520px){main{margin:0 auto;padding:0 8px}header,.panel{padding:18px}h1{font-size:26px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <small>CƠM NHÀ • NƠI KẾT NỐI YÊU THƯƠNG</small>
+  <h1>🍚 Trợ lý 3 Cùng</h1>
+  <p>Chọn tình huống của em, nhận gợi ý Cùng ăn – Cùng nấu – Cùng trò chuyện.</p>
+</header>
+<section class="panel">
+  <p class="notice"><strong>Cẩm nang gợi ý:</strong> các gợi ý do nhóm nghiên cứu biên soạn từ kết quả khảo sát học sinh Trường THPT Đức Linh. Trang không thu thập hay gửi dữ liệu của em đi đâu.</p>
+  <div class="bubble">Xin chào! Em đang gặp khó khăn gì khi thực hiện mô hình “3 Cùng”? Hãy chọn một tình huống để nhận gợi ý phù hợp.</div>
+  <div class="grid" id="choices"></div>
+  <div id="result" aria-live="polite"></div>
+  <button id="copy" class="primary" type="button" hidden>Sao chép kế hoạch hành động</button>
+  <p id="status" role="status"></p>
+  <p class="ho-tro">💛 Nếu em thấy buồn hoặc gia đình đang có khó khăn, hãy chia sẻ với giáo viên chủ nhiệm hoặc phòng tư vấn học đường của trường.</p>
+  <details>
+    <summary>Về trang này</summary>
+    <p>Đây là nguyên mẫu giúp học sinh chọn hành động vừa sức, phù hợp với hoàn cảnh gia đình. Các gợi ý được soạn sẵn, không phải dịch vụ tư vấn tâm lý.</p>
+    <p>Định hướng phát triển: tích hợp trí tuệ nhân tạo có giáo viên giám sát. Khi đó cần kiểm thử phản hồi, bảo vệ dữ liệu học sinh và minh bạch về công cụ sử dụng.</p>
+  </details>
+</section>
+<footer>
+  <span class="khau-hieu">Tắt màn hình – Bật đèn bếp</span><br>
+  Cùng ăn • Cùng nấu • Cùng trò chuyện<br>
+  <a class="ve-trang" href="index.html#ba-cung">← Về trang Cơm nhà</a>
+</footer>
+</main>
+<script>
+const L={
+  troChoi:['🎮 Trò chơi cất điện thoại','index.html#tro-choi'],
+  loiHua:['✋ Lời hứa nhỏ','index.html#loi-hua'],
+  thucDon:['🍲 Thực đơn cả tuần','index.html#thuc-don'],
+  thuThach:['👩‍🍳 Thử thách Vào bếp cùng mẹ','index.html#thu-thach'],
+  baiViet:['📖 Bài viết','index.html#bai-viet'],
+  info:['🖼️ Infographic','index.html#infographic']
+};
+const data=[
+['📚 Đi học thêm về muộn','Em đi học thêm về muộn, không có thời gian ăn cơm cùng bố mẹ.','Không nhất thiết phải ăn cùng gia đình mỗi ngày. Hãy bắt đầu từ những việc phù hợp với lịch học.','Hẹn một bữa cơm chung vào cuối tuần.','Phụ giúp chuẩn bị hoặc dọn dẹp khi có thời gian.','Dành vài phút hỏi han người thân sau khi về nhà.','Chủ động hẹn một bữa cơm cùng gia đình trong tuần này.',['thucDon','loiHua']],
+['📱 Hay dùng điện thoại khi ăn','Em thường xuyên sử dụng điện thoại trong lúc ăn cơm.','Hãy thay đổi thói quen bằng những bước nhỏ, không gây áp lực.','Bật chế độ không làm phiền và để điện thoại ngoài bàn ăn nếu phù hợp.','Phụ giúp bày bàn trước bữa ăn.','Chủ động kể một câu chuyện vui ở trường.','Thử một bữa cơm không sử dụng điện thoại.',['troChoi','loiHua']],
+['💬 Không biết bắt đầu trò chuyện','Em không biết nói chuyện gì với bố mẹ trong bữa cơm.','Một câu hỏi đơn giản và sự lắng nghe chân thành có thể mở đầu cuộc trò chuyện.','Chọn một bữa ăn có thể ngồi cùng người thân.','Cùng bày bàn hoặc chuẩn bị món đơn giản.','Hỏi người thân hôm nay có điều gì vui không; lắng nghe nếu họ muốn chia sẻ.','Bắt đầu một câu chuyện trong bữa cơm tiếp theo.',['baiViet','info']],
+['🍳 Ngại vào bếp','Em không biết nấu ăn nên ngại vào bếp cùng người thân.','Không cần nấu ngon, chỉ cần nấu cùng. Hãy chọn công việc vừa sức.','Cùng người thân thưởng thức món ăn đã chuẩn bị.','Nhặt rau, chuẩn bị chén đũa hoặc học món đơn giản dưới sự hướng dẫn của người lớn.','Hỏi người thân về món ăn yêu thích.','Phụ giúp một công việc an toàn trong bếp hôm nay.',['thucDon','thuThach']],
+['🏡 Gia đình bận rộn','Gia đình em thường xuyên không có thời gian ăn cùng nhau.','Mỗi gia đình có hoàn cảnh khác nhau. Hãy tìm cơ hội kết nối phù hợp, không tạo thêm áp lực.','Cùng thống nhất một khung giờ thuận tiện trong tuần.','Hỗ trợ chuẩn bị hoặc dọn dẹp khi có cơ hội.','Duy trì những cuộc trò chuyện ngắn khi gặp nhau.','Cùng người thân lựa chọn thời gian cho một bữa ăn chung.',['thucDon','loiHua']],
+['❤️ Muốn bày tỏ sự quan tâm','Em muốn quan tâm người thân nhiều hơn nhưng chưa biết làm gì.','Sự quan tâm có thể bắt đầu bằng việc nhỏ và sự tôn trọng.','Mời người thân cùng ăn khi thuận tiện.','Tự nguyện giúp một việc vừa sức.','Nói lời cảm ơn hoặc hỏi thăm người thân.','Chọn một hành động quan tâm phù hợp hôm nay.',['thuThach','loiHua']]];
+let current=-1;
+const choices=document.getElementById('choices'),result=document.getElementById('result'),copy=document.getElementById('copy'),status=document.getElementById('status');
+data.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='chon';b.textContent=d[0];b.setAttribute('aria-pressed','false');b.onclick=()=>show(i);choices.append(b)});
+function show(i){
+  current=i;const d=data[i];
+  [...choices.children].forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',String(i===j))});
+  result.innerHTML='';
+  const u=document.createElement('div');u.className='bubble user';u.textContent=d[1];result.append(u);
+  const r=document.createElement('div');r.className='bubble';
+  const h=document.createElement('strong');h.textContent='🍚 Gợi ý 3 Cùng';r.append(h);
+  const p=document.createElement('p');p.textContent=d[2];r.append(p);
+  ['🍚 Cùng ăn','🥬 Cùng nấu','💬 Cùng trò chuyện'].forEach((t,j)=>{const a=document.createElement('div');a.className='action';const s=document.createElement('strong');s.textContent=t;a.append(s,document.createTextNode(d[j+3]));r.append(a)});
+  const task=document.createElement('div');task.className='task';task.textContent='🎯 Thử thách: '+d[6];r.append(task);
+  const lk=document.createElement('div');lk.className='lien-ket';
+  d[7].forEach(k=>{const a=document.createElement('a');a.href=L[k][1];a.textContent=L[k][0];lk.append(a)});
+  r.append(lk);result.append(r);
+  copy.hidden=false;status.textContent='';
+}
+copy.onclick=async()=>{const d=data[current];const t='Kế hoạch 3 Cùng\nCùng ăn: '+d[3]+'\nCùng nấu: '+d[4]+'\nCùng trò chuyện: '+d[5]+'\nThử thách: '+d[6]+'\nTắt màn hình – Bật đèn bếp!';try{await navigator.clipboard.writeText(t);status.textContent='Đã sao chép kế hoạch.'}catch(e){status.textContent='Không thể sao chép tự động. Em có thể chọn và sao chép nội dung trên màn hình.'}};
+</script>
+</body>
+</html>
