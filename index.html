@@ -103,8 +103,7 @@
   .loi-mam{font-size:22px;margin:8px 0 0;min-height:1.6em}
   @media (max-width:760px){
     .hero .khung{grid-template-columns:1fr;padding-top:32px;padding-bottom:44px}
-    .mam-wrap{order:-1}
-    .mam-wrap svg{max-width:300px}
+    .mam-wrap svg{max-width:260px}
   }
 
   /* ===== Các phần chung ===== */
@@ -122,7 +121,6 @@
 
 
   /* ===== Mô hình 3 Cùng ===== */
-  .ba-cung{padding-top:24px!important}
   .khau-hieu{display:inline-block;background:var(--lua);color:#16213E;font-weight:800;padding:6px 16px;border-radius:999px;margin:0 0 18px;font-size:16px}
   .luoi-3cung{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .the-3cung{background:var(--the);border:3px solid var(--men-lam);border-radius:24px;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
@@ -140,6 +138,27 @@
   .o-tro-ly .nut{background:var(--men-lam);color:#fff}
   .nhan-tru-cot{display:inline-block;font-size:13px;font-weight:800;padding:4px 14px;border-radius:999px;background:var(--lua);color:#16213E;margin:0 0 12px;text-decoration:none}
   @media (max-width:760px){ .luoi-3cung{grid-template-columns:1fr} }
+
+
+  /* ===== Bố cục theo 3 trụ cột ===== */
+  .ba-cung{background:#FFF4D6}
+  :root[data-theme="dark"] .ba-cung{background:#2A2614}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ba-cung{background:#2A2614} }
+  .dau-nhom{background:var(--lua);color:#16213E}
+  .dau-nhom .khung{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px;font-size:20px}
+  .dau-nhom b{font-weight:900;letter-spacing:.02em;text-transform:uppercase}
+  .hero .ba-tu{font-weight:700;font-size:18px;color:var(--lua);margin:0 0 14px;letter-spacing:.01em}
+  nav a.noi-bat{color:var(--lua);font-weight:800;opacity:1}
+  .loi-hua{background:var(--su-trang)}
+  #hoat-dong{background:var(--lam-nhat)}
+  .hua-khung{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+  .the-cam-ket{background:var(--men-lam);color:#fff;border-radius:24px;padding:28px}
+  .the-cam-ket .lon{font-size:clamp(26px,4vw,34px);font-weight:900;line-height:1.15;margin:0 0 10px;color:var(--lua)}
+  .the-cam-ket p{margin:0 0 16px;opacity:.92}
+  .the-cam-ket a{color:#fff;font-weight:700}
+  .di-cho{max-height:460px;overflow:auto}
+  @media print{ .di-cho{max-height:none;overflow:visible} }
+  @media (max-width:760px){ .hua-khung{grid-template-columns:1fr} .dau-nhom .khung{font-size:17px} }
 
   /* Bài viết */
   .bai-viet{background:var(--lam-nhat)}
@@ -502,15 +521,12 @@
     <nav aria-label="Điều hướng chính">
       <button class="nut-menu" aria-expanded="false" aria-controls="menu">Menu</button>
       <ul id="menu">
-        <li><a href="#vi-sao">Vì sao</a></li>
-        <li><a href="#ba-cung">3 Cùng</a></li>
-        <li><a href="#bai-viet">Bài viết</a></li>
-        <li><a href="#infographic">Infographic</a></li>
-        <li><a href="#video">Video</a></li>
-        <li><a href="#hoat-dong">Kết nối</a></li>
+        <li><a class="noi-bat" href="#ba-cung">3 Cùng</a></li>
+        <li><a href="#tro-choi">Trò chơi</a></li>
         <li><a href="#thuc-don">Thực đơn</a></li>
         <li><a href="#thu-thach">Thử thách</a></li>
-        <li><a href="#tro-choi">Trò chơi</a></li>
+        <li><a href="#bai-viet">Bài viết</a></li>
+        <li><a href="#video">Video</a></li>
         <li><a href="#khao-sat">Khảo sát</a></li>
         <li><a href="#nhom-thuc-hien">Nhóm thực hiện</a></li>
       </ul>
@@ -525,12 +541,12 @@
     <div>
       <p class="ghi-tay tay">Tối nay nhà mình ăn gì?</p>
       <h1>Về ăn cơm nhà</h1>
+      <p class="ba-tu">Cùng ăn • Cùng nấu • Cùng trò chuyện</p>
       <p class="khau-hieu">Tắt màn hình – Bật đèn bếp</p>
       <p class="dan">Chiến dịch của học sinh Trường THPT Đức Linh, mời các bạn giữ lại một bữa cơm mỗi ngày để ngồi cùng gia đình, cất điện thoại và kể nhau nghe chuyện hôm nay.</p>
       <div class="cac-nut">
-        <a class="nut nut-chinh" href="#thu-thach">Tham gia thử thách</a>
-        <a class="nut nut-vien" href="#ba-cung">Gợi ý 3 Cùng cho em</a>
-        <a class="nut nut-vien" href="#khao-sat">Làm khảo sát</a>
+        <a class="nut nut-chinh" href="#ba-cung">Bắt đầu 3 Cùng</a>
+        <a class="nut nut-vien" href="#thu-thach">Tham gia thử thách</a>
       </div>
     </div>
 
@@ -614,7 +630,7 @@
 <section class="phan ba-cung" id="ba-cung">
   <div class="khung">
     <h2>Mô hình “3 Cùng”</h2>
-    <p class="mo-dau">Cùng ăn – Cùng nấu – Cùng trò chuyện. Ba việc nhỏ, làm được ngay trong bữa cơm nhà mình. Mỗi hoạt động trên trang này đều thuộc một trong ba trụ cột.</p>
+    <p class="mo-dau">Cùng ăn – Cùng nấu – Cùng trò chuyện. Ba việc nhỏ, làm được ngay trong bữa cơm nhà mình. Các hoạt động bên dưới được xếp theo đúng ba trụ cột này.</p>
     <div class="luoi-3cung">
       <div class="the-3cung">
         <span class="bieu-tuong" aria-hidden="true">🍚</span>
@@ -622,7 +638,7 @@
         <p>Sắp xếp ăn cùng gia đình khi điều kiện cho phép, cất điện thoại khỏi mâm cơm.</p>
         <ul>
           <li><a href="#tro-choi">→ Trò chơi “Cất điện thoại khỏi mâm”</a></li>
-          <li><a href="#loi-hua">→ Lời hứa nhỏ cho tuần này</a></li>
+          <li><a href="#loi-hua">→ Cam kết “Tắt màn hình – Bật đèn bếp”</a></li>
         </ul>
       </div>
       <div class="the-3cung">
@@ -631,7 +647,7 @@
         <p>Chia sẻ việc chuẩn bị, nấu nướng và dọn dẹp bữa cơm cùng người thân.</p>
         <ul>
           <li><a href="#thuc-don">→ Thực đơn cơm nhà cả tuần</a></li>
-          <li><a href="#thu-thach">→ Thử thách “Vào bếp cùng mẹ”</a></li>
+          <li><a href="#thu-thach">→ Thử thách “Vào bếp cùng mẹ” và Góc bếp</a></li>
         </ul>
       </div>
       <div class="the-3cung">
@@ -641,7 +657,7 @@
         <ul>
           <li><a href="#bai-viet">→ Bài viết</a></li>
           <li><a href="#infographic">→ Infographic</a></li>
-          <li><a href="#loi-hua">→ Lời hứa nhỏ cho tuần này</a></li>
+          <li><a href="#video">→ Video “Bữa cơm nhà mình”</a></li>
         </ul>
       </div>
     </div>
@@ -654,6 +670,160 @@
     </div>
   </div>
 </section>
+
+<!-- ===== NHÓM TRỤ CỘT: CÙNG ĂN ===== -->
+<div class="dau-nhom" id="nhom-cung-an"><div class="khung"><span aria-hidden="true">🍚</span><b>Cùng ăn</b></div></div>
+
+<!-- ===== TRÒ CHƠI ===== -->
+<section class="phan tro-choi" id="tro-choi">
+  <div class="khung">
+    <div>
+      <h2>Trò chơi: Cất điện thoại khỏi mâm</h2>
+      <p class="mo-dau" style="margin-bottom:20px">Điện thoại cứ thi nhau “mọc” lên giữa mâm cơm. Bạn có 30 giây để cất hết chúng đi, nhưng nhớ đừng làm đổ bát cơm của cả nhà!</p>
+      <ul class="luat">
+        <li>Chạm vào 📱 để cất điện thoại: <b>+1 điểm</b>, cất liên tiếp được thưởng thêm.</li>
+        <li>Chạm nhầm 🍚 bát cơm hay 🍲 nồi canh: <b>trừ 2 điểm</b>.</li>
+        <li>Trên máy tính có thể bấm phím số <kbd>1</kbd>–<kbd>9</kbd> theo vị trí các ô.</li>
+      </ul>
+      <div class="bang-diem" aria-live="polite">
+        <div><b id="tc-diem">0</b><span>Điểm</span></div>
+        <div><b id="tc-gio">30</b><span>Giây còn lại</span></div>
+        <div><b id="tc-ky-luc">0</b><span>Kỷ lục của bạn</span></div>
+      </div>
+      <button class="nut nut-chinh" type="button" id="tc-bat-dau">Bắt đầu chơi</button>
+      <p class="ket-qua-choi tay" id="tc-ket-qua" aria-live="polite"></p>
+    </div>
+    <div class="ban-choi" id="ban-choi" aria-label="Mâm cơm có 9 chỗ">
+      <p class="phu-ban tay" id="tc-phu">Bấm “Bắt đầu chơi” nhé!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LỜI HỨA ===== -->
+<section class="phan loi-hua" id="loi-hua">
+  <div class="khung">
+    <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng ăn</a>
+    <h2>Cam kết “Tắt màn hình – Bật đèn bếp”</h2>
+    <p class="mo-dau">Chọn những việc bạn hứa sẽ làm trong bữa cơm tối nay. Lựa chọn chỉ lưu trên máy của bạn.</p>
+    <div class="hua-khung">
+    <div>
+    <ul class="danh-sach-hua" id="danh-sach-hua">
+      <li><label><input type="checkbox" value="0">Úp điện thoại xuống khi ăn cơm</label></li>
+      <li><label><input type="checkbox" value="1">Phụ bày mâm hoặc dọn rửa sau bữa ăn</label></li>
+      <li><label><input type="checkbox" value="2">Kể cho cả nhà một chuyện ở trường hôm nay</label></li>
+      <li><label><input type="checkbox" value="3">Khen một món ăn và cảm ơn người nấu</label></li>
+    </ul>
+    <p class="ket-hua tay" id="ket-hua" aria-live="polite"></p>
+    </div>
+    <aside class="the-cam-ket">
+      <p class="lon">Tắt màn hình<br>Bật đèn bếp</p>
+      <p>Úp điện thoại xuống khi ngồi vào mâm. Ba mươi phút bữa cơm là để nhìn nhau, hỏi han và lắng nghe.</p>
+      <p>Chưa biết bắt đầu từ đâu? <a href="tro-ly-3-cung.html">Mở Trợ lý 3 Cùng →</a></p>
+    </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NHÓM TRỤ CỘT: CÙNG NẤU ===== -->
+<div class="dau-nhom" id="nhom-cung-nau"><div class="khung"><span aria-hidden="true">🥬</span><b>Cùng nấu</b></div></div>
+
+<!-- ===== THỰC ĐƠN CẢ TUẦN ===== -->
+<section class="phan thuc-don" id="thuc-don">
+  <div class="khung">
+    <h2>Thực đơn cơm nhà cả tuần</h2>
+    <p class="mo-dau">Cùng bố mẹ lên mâm cơm tối cho 7 ngày: mỗi mâm một món chính, một món canh, một món rau. Trang tự tính dinh dưỡng và lập sẵn danh sách đi chợ. Thực đơn chỉ lưu trên máy của bạn.</p>
+    <div class="td-dk">
+      <button class="nut" type="button" id="td-goi-y">Gợi ý cả tuần</button>
+      <div class="o-nhap"><label for="td-nguoi">Số người ăn</label><input id="td-nguoi" type="number" min="1" max="12" value="4" inputmode="numeric"></div>
+      <div class="o-nhap"><label for="td-bat">Bát cơm mỗi người</label>
+        <select id="td-bat"><option value="1">1 bát</option><option value="1.5">1,5 bát</option><option value="2" selected>2 bát</option><option value="2.5">2,5 bát</option><option value="3">3 bát</option></select></div>
+      <button class="nut phu" type="button" id="td-in">In thực đơn</button>
+    </div>
+    <div class="luoi-ngay" id="luoi-ngay"></div>
+    <div class="td-tong">
+      <div class="td-the">
+        <h3>Dinh dưỡng cả tuần</h3>
+        <p class="phu" id="td-tb"></p>
+        <div class="chat" id="td-chat"></div>
+        <ul class="kiem-tra" id="td-kiem-tra"></ul>
+      </div>
+      <div class="td-the">
+        <h3>Danh sách đi chợ</h3>
+        <p class="phu" id="td-cho-phu"></p>
+        <ul class="di-cho" id="td-di-cho"></ul>
+      </div>
+    </div>
+    <p class="td-nguon">Số liệu dinh dưỡng là ước tính cho một suất ăn gia đình thông thường, chỉ để tham khảo. Tỉ lệ năng lượng nên có từ đạm 13–20%, chất béo 20–30%, bột đường 55–65% và mức năng lượng bữa tối khoảng 30–35% nhu cầu cả ngày của tuổi 16–18 dựa theo khuyến nghị của Viện Dinh dưỡng Quốc gia.</p>
+  </div>
+</section>
+
+<!-- ===== THỬ THÁCH ===== -->
+<section class="phan thu-thach" id="thu-thach">
+  <div class="khung">
+    <div class="thu-thach-tren">
+      <div>
+        <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng nấu</a>
+        <h2>Thử thách "Vào bếp cùng mẹ"</h2>
+        <p class="mo-dau" style="margin-bottom:24px">Không cần nấu ngon, chỉ cần nấu cùng nhau.</p>
+        <ol class="luat">
+          <li>Cùng mẹ, bố, ông bà hoặc anh chị nấu một bữa cơm cho cả nhà.</li>
+          <li>Chụp một tấm ảnh khi đang nấu hoặc khi cả nhà ngồi quanh mâm.</li>
+          <li>Viết một câu về điều bạn nhận ra trong bữa cơm đó.</li>
+          <li>Gửi ảnh ngay tại đây. Bạn cũng có thể đăng lên Facebook, TikTok kèm hashtag bên dưới.</li>
+        </ol>
+        <p class="hashtag tay">#VeAnComNha #ComNhaDucLinh</p>
+      </div>
+
+      <form class="the-gui" id="form-gui" novalidate>
+        <h3>Gửi ảnh của bạn</h3>
+        <label class="chon-anh" id="chon-anh">
+          <input type="file" id="tep-anh" accept="image/*" aria-label="Chọn hoặc chụp ảnh">
+          <span class="bieu-tuong" aria-hidden="true">📷</span>
+          <strong>Chọn hoặc chụp ảnh</strong>
+          <small>Ảnh JPG, PNG; trên điện thoại có thể chụp trực tiếp</small>
+          <img id="xem-truoc" alt="Ảnh bạn vừa chọn">
+          <span class="doi-anh">Đổi ảnh khác</span>
+        </label>
+        <div class="hai-cot">
+          <div class="o-nhap"><label for="ten">Tên hiển thị</label><input id="ten" maxlength="40" placeholder="VD: Thảo My" autocomplete="off"></div>
+          <div class="o-nhap"><label for="lop">Lớp</label><input id="lop" maxlength="8" placeholder="VD: 12T1" autocomplete="off"></div>
+        </div>
+        <div class="o-nhap">
+          <label for="cam-nhan">Điều bạn nhận ra trong bữa cơm này</label>
+          <textarea id="cam-nhan" maxlength="150" placeholder="VD: Hóa ra kho cá lâu hơn mình tưởng. Cảm ơn mẹ!"></textarea>
+          <span class="dem-chu" id="dem-chu">0/150</span>
+        </div>
+        <label class="dong-y"><input type="checkbox" id="dong-y">Em và gia đình đồng ý cho đăng ảnh này lên trang comnha.io.vn.</label>
+        <button class="nut" type="submit" id="nut-gui">Gửi ảnh</button>
+        <p class="trang-thai-gui" id="trang-thai-gui" aria-live="polite"></p>
+        <p class="ghi-chu-duyet">Ảnh sẽ xuất hiện ở Góc bếp nhà mình sau khi thầy cô duyệt.</p>
+      </form>
+    </div>
+
+    <div class="goc-bep">
+      <div class="goc-bep-dau">
+        <h3>Góc bếp nhà mình</h3>
+        <p class="so-anh" id="so-anh"></p>
+      </div>
+      <div class="luoi-anh" id="luoi-anh" aria-label="Ảnh các bạn gửi về"></div>
+    </div>
+  </div>
+</section>
+
+<dialog class="xem-anh" id="xem-anh" aria-label="Xem ảnh lớn">
+  <figure>
+    <img id="anh-lon" alt="">
+    <figcaption><span class="cam-nhan" id="lon-cam-nhan"></span><span class="ai" id="lon-ai"></span></figcaption>
+  </figure>
+  <div class="dieu-khien">
+    <button type="button" id="nut-truoc">Ảnh trước</button>
+    <button type="button" id="nut-dong">Đóng</button>
+    <button type="button" id="nut-sau">Ảnh sau</button>
+  </div>
+</dialog>
+
+<!-- ===== NHÓM TRỤ CỘT: CÙNG TRÒ CHUYỆN ===== -->
+<div class="dau-nhom" id="nhom-cung-tro-chuyen"><div class="khung"><span aria-hidden="true">💬</span><b>Cùng trò chuyện</b></div></div>
 
 <!-- ===== BÀI VIẾT ===== -->
 <section class="phan bai-viet" id="bai-viet">
@@ -978,6 +1148,7 @@
 <!-- Danh sách clip nằm trong khối VIDEO ở phần script phía dưới -->
 <section class="phan video" id="video">
   <div class="khung">
+    <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng ăn – Cùng trò chuyện</a>
     <h2>Bữa cơm nhà mình</h2>
     <p class="mo-dau">Những thước phim ngắn do chính các bạn học sinh quay lại bữa cơm của gia đình mình. Bấm vào clip để xem.</p>
     <div class="luoi-video" id="luoi-video"></div>
@@ -1009,7 +1180,6 @@
       <article>
         <h3>Sinh hoạt dưới cờ và phát thanh học đường</h3>
         <p>Tiểu phẩm, chia sẻ và bản tin phát thanh giờ ra chơi về chủ đề bữa cơm gia đình.</p>
-        <span class="trang-thai">Lịch cụ thể sẽ cập nhật tại đây</span>
       </article>
       <article>
         <h3>Thử thách "Vào bếp cùng mẹ"</h3>
@@ -1017,144 +1187,6 @@
         <a class="lien-ket" href="#thu-thach">Xem cách tham gia</a>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ===== THỰC ĐƠN CẢ TUẦN ===== -->
-<section class="phan thuc-don" id="thuc-don">
-  <div class="khung">
-    <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng nấu</a>
-    <h2>Thực đơn cơm nhà cả tuần</h2>
-    <p class="mo-dau">Cùng bố mẹ lên mâm cơm tối cho 7 ngày: mỗi mâm một món chính, một món canh, một món rau. Trang tự tính dinh dưỡng và lập sẵn danh sách đi chợ. Thực đơn chỉ lưu trên máy của bạn.</p>
-    <div class="td-dk">
-      <button class="nut" type="button" id="td-goi-y">Gợi ý cả tuần</button>
-      <div class="o-nhap"><label for="td-nguoi">Số người ăn</label><input id="td-nguoi" type="number" min="1" max="12" value="4" inputmode="numeric"></div>
-      <div class="o-nhap"><label for="td-bat">Bát cơm mỗi người</label>
-        <select id="td-bat"><option value="1">1 bát</option><option value="1.5">1,5 bát</option><option value="2" selected>2 bát</option><option value="2.5">2,5 bát</option><option value="3">3 bát</option></select></div>
-      <button class="nut phu" type="button" id="td-in">In thực đơn</button>
-    </div>
-    <div class="luoi-ngay" id="luoi-ngay"></div>
-    <div class="td-tong">
-      <div class="td-the">
-        <h3>Dinh dưỡng cả tuần</h3>
-        <p class="phu" id="td-tb"></p>
-        <div class="chat" id="td-chat"></div>
-        <ul class="kiem-tra" id="td-kiem-tra"></ul>
-      </div>
-      <div class="td-the">
-        <h3>Danh sách đi chợ</h3>
-        <p class="phu" id="td-cho-phu"></p>
-        <ul class="di-cho" id="td-di-cho"></ul>
-      </div>
-    </div>
-    <p class="td-nguon">Số liệu dinh dưỡng là ước tính cho một suất ăn gia đình thông thường, chỉ để tham khảo. Tỉ lệ năng lượng nên có từ đạm 13–20%, chất béo 20–30%, bột đường 55–65% và mức năng lượng bữa tối khoảng 30–35% nhu cầu cả ngày của tuổi 16–18 dựa theo khuyến nghị của Viện Dinh dưỡng Quốc gia.</p>
-  </div>
-</section>
-
-<!-- ===== THỬ THÁCH ===== -->
-<section class="phan thu-thach" id="thu-thach">
-  <div class="khung">
-    <div class="thu-thach-tren">
-      <div>
-        <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng nấu</a>
-        <h2>Thử thách "Vào bếp cùng mẹ"</h2>
-        <p class="mo-dau" style="margin-bottom:24px">Không cần nấu ngon, chỉ cần nấu cùng nhau.</p>
-        <ol class="luat">
-          <li>Cùng mẹ, bố, ông bà hoặc anh chị nấu một bữa cơm cho cả nhà.</li>
-          <li>Chụp một tấm ảnh khi đang nấu hoặc khi cả nhà ngồi quanh mâm.</li>
-          <li>Viết một câu về điều bạn nhận ra trong bữa cơm đó.</li>
-          <li>Gửi ảnh ngay tại đây. Bạn cũng có thể đăng lên Facebook, TikTok kèm hashtag bên dưới.</li>
-        </ol>
-        <p class="hashtag tay">#VeAnComNha #ComNhaDucLinh</p>
-      </div>
-
-      <form class="the-gui" id="form-gui" novalidate>
-        <h3>Gửi ảnh của bạn</h3>
-        <label class="chon-anh" id="chon-anh">
-          <input type="file" id="tep-anh" accept="image/*" aria-label="Chọn hoặc chụp ảnh">
-          <span class="bieu-tuong" aria-hidden="true">📷</span>
-          <strong>Chọn hoặc chụp ảnh</strong>
-          <small>Ảnh JPG, PNG; trên điện thoại có thể chụp trực tiếp</small>
-          <img id="xem-truoc" alt="Ảnh bạn vừa chọn">
-          <span class="doi-anh">Đổi ảnh khác</span>
-        </label>
-        <div class="hai-cot">
-          <div class="o-nhap"><label for="ten">Tên hiển thị</label><input id="ten" maxlength="40" placeholder="VD: Thảo My" autocomplete="off"></div>
-          <div class="o-nhap"><label for="lop">Lớp</label><input id="lop" maxlength="8" placeholder="VD: 12T1" autocomplete="off"></div>
-        </div>
-        <div class="o-nhap">
-          <label for="cam-nhan">Điều bạn nhận ra trong bữa cơm này</label>
-          <textarea id="cam-nhan" maxlength="150" placeholder="VD: Hóa ra kho cá lâu hơn mình tưởng. Cảm ơn mẹ!"></textarea>
-          <span class="dem-chu" id="dem-chu">0/150</span>
-        </div>
-        <label class="dong-y"><input type="checkbox" id="dong-y">Em và gia đình đồng ý cho đăng ảnh này lên trang comnha.io.vn.</label>
-        <button class="nut" type="submit" id="nut-gui">Gửi ảnh</button>
-        <p class="trang-thai-gui" id="trang-thai-gui" aria-live="polite"></p>
-        <p class="ghi-chu-duyet">Ảnh sẽ xuất hiện ở Góc bếp nhà mình sau khi thầy cô duyệt.</p>
-      </form>
-    </div>
-
-    <div class="goc-bep">
-      <div class="goc-bep-dau">
-        <h3>Góc bếp nhà mình</h3>
-        <p class="so-anh" id="so-anh"></p>
-      </div>
-      <div class="luoi-anh" id="luoi-anh" aria-label="Ảnh các bạn gửi về"></div>
-    </div>
-  </div>
-</section>
-
-<dialog class="xem-anh" id="xem-anh" aria-label="Xem ảnh lớn">
-  <figure>
-    <img id="anh-lon" alt="">
-    <figcaption><span class="cam-nhan" id="lon-cam-nhan"></span><span class="ai" id="lon-ai"></span></figcaption>
-  </figure>
-  <div class="dieu-khien">
-    <button type="button" id="nut-truoc">Ảnh trước</button>
-    <button type="button" id="nut-dong">Đóng</button>
-    <button type="button" id="nut-sau">Ảnh sau</button>
-  </div>
-</dialog>
-
-<!-- ===== TRÒ CHƠI ===== -->
-<section class="phan tro-choi" id="tro-choi">
-  <div class="khung">
-    <div>
-      <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng ăn</a>
-      <h2>Trò chơi: Cất điện thoại khỏi mâm</h2>
-      <p class="mo-dau" style="margin-bottom:20px">Điện thoại cứ thi nhau “mọc” lên giữa mâm cơm. Bạn có 30 giây để cất hết chúng đi, nhưng nhớ đừng làm đổ bát cơm của cả nhà!</p>
-      <ul class="luat">
-        <li>Chạm vào 📱 để cất điện thoại: <b>+1 điểm</b>, cất liên tiếp được thưởng thêm.</li>
-        <li>Chạm nhầm 🍚 bát cơm hay 🍲 nồi canh: <b>trừ 2 điểm</b>.</li>
-        <li>Trên máy tính có thể bấm phím số <kbd>1</kbd>–<kbd>9</kbd> theo vị trí các ô.</li>
-      </ul>
-      <div class="bang-diem" aria-live="polite">
-        <div><b id="tc-diem">0</b><span>Điểm</span></div>
-        <div><b id="tc-gio">30</b><span>Giây còn lại</span></div>
-        <div><b id="tc-ky-luc">0</b><span>Kỷ lục của bạn</span></div>
-      </div>
-      <button class="nut nut-chinh" type="button" id="tc-bat-dau">Bắt đầu chơi</button>
-      <p class="ket-qua-choi tay" id="tc-ket-qua" aria-live="polite"></p>
-    </div>
-    <div class="ban-choi" id="ban-choi" aria-label="Mâm cơm có 9 chỗ">
-      <p class="phu-ban tay" id="tc-phu">Bấm “Bắt đầu chơi” nhé!</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== LỜI HỨA ===== -->
-<section class="phan loi-hua" id="loi-hua">
-  <div class="khung">
-    <a class="nhan-tru-cot" href="#ba-cung">Cùng ăn – Cùng nấu – Cùng trò chuyện</a>
-    <h2>Lời hứa nhỏ cho tuần này</h2>
-    <p class="mo-dau">Chọn những việc bạn sẽ làm trong bữa cơm tối nay. Lựa chọn chỉ lưu trên máy của bạn.</p>
-    <ul class="danh-sach-hua" id="danh-sach-hua">
-      <li><label><input type="checkbox" value="0">Úp điện thoại xuống khi ăn cơm</label></li>
-      <li><label><input type="checkbox" value="1">Phụ bày mâm hoặc dọn rửa sau bữa ăn</label></li>
-      <li><label><input type="checkbox" value="2">Kể cho cả nhà một chuyện ở trường hôm nay</label></li>
-      <li><label><input type="checkbox" value="3">Khen một món ăn và cảm ơn người nấu</label></li>
-    </ul>
-    <p class="ket-hua tay" id="ket-hua" aria-live="polite"></p>
   </div>
 </section>
 
