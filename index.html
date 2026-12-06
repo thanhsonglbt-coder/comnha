@@ -954,7 +954,7 @@
 <section class="phan bai-viet" id="bai-viet">
   <div class="khung">
     <h2>Bài viết</h2>
-    <p class="mo-dau">Những câu chuyện nhỏ quanh mâm cơm nhà, từ chuyên gia, sinh viên, phụ huynh và học sinh. Bạn có bài muốn chia sẻ? Gửi cho Fanpage của nhóm nhé.</p>
+    <p class="mo-dau">Những câu chuyện nhỏ quanh mâm cơm nhà, từ chuyên gia, sinh viên, phụ huynh và học sinh.</p>
     <div class="loc-bai" id="loc-bai" role="group" aria-label="Lọc bài viết"></div>
     <div class="luoi-bai" id="luoi-bai"></div>
 
@@ -1290,17 +1290,17 @@
 <section class="phan" id="hoat-dong">
   <div class="khung">
     <h2>Theo dõi và lan tỏa</h2>
-    <p class="mo-dau">Thông điệp “Về ăn cơm nhà” có mặt trên mạng và ngay tại trường.</p>
+    <p class="mo-dau">Thông điệp “Về ăn cơm nhà” có mặt trên trang web này và ngay tại trường.</p>
     <div class="kenh">
       <article>
         <h3>Bài viết và infographic</h3>
         <p>Những con số, câu chuyện và hình ảnh ngắn gọn về ý nghĩa của bữa cơm chung, đăng đều mỗi tuần.</p>
-        <a class="lien-ket" data-link="fanpage" href="#">Xem trên Fanpage</a>
+        <a class="lien-ket" href="#bai-viet">Đọc bài viết</a>
       </article>
       <article>
         <h3>Video ngắn</h3>
         <p>Các clip dưới một phút do chính học sinh quay: bữa cơm nhà mình, món mẹ nấu, câu chuyện bên mâm.</p>
-        <a class="lien-ket" data-link="tiktok" href="#">Xem trên TikTok</a>
+        <a class="lien-ket" href="#video">Xem video</a>
       </article>
       <article>
         <h3>Sinh hoạt dưới cờ và phát thanh học đường</h3>
@@ -1469,7 +1469,7 @@ formGui.addEventListener("submit", async e => {
   const f = tepAnh.files[0], ten = "", lop = ""; // không thu thập tên, lớp
   if (!f) return baoTT("Bạn chưa chọn ảnh.", "loi");
   if (!document.getElementById("dong-y").checked) return baoTT("Bạn cần đánh dấu ô đồng ý của gia đình trước khi gửi.", "loi");
-  if (!daBatGui) return baoTT("Hiện chưa gửi ảnh trực tiếp tại đây được. Bạn gửi ảnh kèm câu cảm nhận qua tin nhắn Fanpage của nhóm nhé!", "loi");
+  if (!daBatGui) return baoTT("Hiện chưa gửi ảnh trực tiếp tại đây được. Bạn gửi ảnh kèm câu cảm nhận trực tiếp cho nhóm thực hiện nhé!", "loi");
   nutGui.disabled = true; baoTT("Đang gửi ảnh...");
   try {
     const blob = await nenAnh(f);
