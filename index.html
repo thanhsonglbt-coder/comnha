@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-phoi="b">
+<html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -504,169 +504,6 @@
   .thong-ke span{font-size:14px;opacity:.85}
   .thong-ke .ghi-chu-dem{grid-column:1/-1;font-size:13px;opacity:.6;margin:0}
 </style>
-<!-- ===== GIAO DIỆN BỮA CƠM NHÀ VIỆT: phương án B (lá chuối) ===== -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
-<style id="giao-dien-com-nha">
-  /* Phương án A: Mâm cơm chiều quê – nâu đất, đỏ gạch, vàng nghệ, xanh lá rau */
-  :root{
-    --men-lam:#7A3418; --men-lam-dam:#5E2610; --dau:#5A240E;
-    --muc:#2B1B12; --su-trang:#FBF3E4; --lam-nhat:#F4E2C1; --the:#FFFCF6;
-    --lua:#E9A11B; --ot:#B8432B; --go:#8A5A2B; --chu-phu:#6A5444;
-    --la:#4E7D3A; --rau-nhat:#E7EED6; --rom:#FBE6B5; --vien-o:#E2C9A0;
-    --tro-choi:#9E3B23; --video:#2B1B12; --bat:#2F4F8F;
-    --hero:radial-gradient(120% 90% at 80% 40%,#9A4A24 0%,#7A3418 45%,#5A240E 100%);
-  }
-  :root[data-phoi="b"]{
-    /* Phương án B: Lá chuối – gốm men – xanh lá rau làm chủ đạo */
-    --men-lam:#2F5E3A; --men-lam-dam:#234A2C; --dau:#1F4227;
-    --muc:#1F2A1C; --su-trang:#F8F5EA; --lam-nhat:#EFE6CF; --the:#FFFFFF;
-    --lua:#E6A23C; --ot:#B8432B; --go:#8B4A2B; --chu-phu:#55604E;
-    --la:#2F5E3A; --rau-nhat:#E3EBD3; --rom:#F6E9C8; --vien-o:#CBD7B8;
-    --tro-choi:#8B4A2B; --video:#1E2B1F; --bat:#8B4A2B;
-    --hero:radial-gradient(120% 90% at 80% 40%,#3F7A4B 0%,#2F5E3A 45%,#1F4227 100%);
-  }
-  :root[data-theme="dark"]{ --muc:#F5E9D8; --su-trang:#1E140D; --lam-nhat:#2E2015; --chu-phu:#CDB9A3; --the:#2A1C12; --rau-nhat:#232A18; --rom:#2E2412; --vien-o:#5A4330; }
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --muc:#F5E9D8; --su-trang:#1E140D; --lam-nhat:#2E2015; --chu-phu:#CDB9A3; --the:#2A1C12; --rau-nhat:#232A18; --rom:#2E2412; --vien-o:#5A4330; } }
-
-  /* Phông chữ: tiêu đề có chân mang chất cổ điển, chữ viết tay mềm mại */
-  .hero h1,.phan h2,.bai h3,.info h3,.the-cam-ket .lon,.the-3cung h3,.the-bai h3,.goc-bep h3,.lien-he h3,.the-ks h3,.td-the h3,.nguoi h3,.bang-de-tai .ten-de-tai{font-family:"Playfair Display",Georgia,"Times New Roman",serif;letter-spacing:-.005em}
-  .hero h1{font-weight:900;line-height:1.02;text-shadow:0 3px 0 rgba(0,0,0,.18)}
-  .phan h2{font-weight:800}
-  .tay,.hero .ghi-tay,.info .chot,.hashtag,.loi-mam,.ket-hua,.ket-qua-choi{font-family:"Dancing Script","Patrick Hand",cursive;font-weight:700}
-  .hero .ghi-tay{font-size:30px}
-  .logo{font-family:"Playfair Display",Georgia,serif;letter-spacing:0}
-
-  /* Băng tên đề tài + viền hồi văn */
-  .bang-de-tai,:root[data-theme="dark"] .bang-de-tai{background:var(--muc-dam,#2B1B12);border-bottom:0;position:relative}
-  :root[data-phoi="b"] .bang-de-tai{--muc-dam:#1F2A1C}
-  .bang-de-tai::after,header.dau::after,footer::before{content:"";display:block;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M1 13V1h12v9H5V5h4' fill='none' stroke='%23E9A11B' stroke-width='1.8' stroke-linecap='square'/%3E%3Cpath d='M15 1v12h12V4h-8v5h4' fill='none' stroke='%23E9A11B' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") repeat-x center/28px 14px}
-  .bang-de-tai::after{position:absolute;left:0;right:0;bottom:-14px;z-index:11}
-  header.dau{background:var(--dau)}
-  header.dau::after{background-color:var(--dau);opacity:1}
-  nav ul{background:var(--dau)}
-  @media (min-width:761px){ nav ul{background:transparent} }
-  .bang-de-tai{margin-bottom:0}
-
-  /* Hero: mâm cơm đặt trên mặt trống đồng, nền có bát đũa mờ */
-  .hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='rgba(255,230,190,.07)' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M18 40h40a20 20 0 0 1-40 0z'/%3E%3Cpath d='M30 66h16'/%3E%3Cpath d='M66 18l22 40M74 16l22 40'/%3E%3Cpath d='M110 110q20-24 40 0q-20 24-40 0z M110 110h40'/%3E%3Ccircle cx='40' cy='128' r='14'/%3E%3Ccircle cx='40' cy='128' r='6'/%3E%3C/svg%3E"),var(--hero);position:relative}
-  .mam-wrap{isolation:isolate}
-  .mam-wrap::before{content:"";position:absolute;left:50%;top:min(220px,calc(50vw - 20px));width:min(720px,165%);aspect-ratio:1;transform:translate(-50%,-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='rgba(255,226,170,.16)' stroke-width='3'%3E%3Ccircle cx='300' cy='300' r='292'/%3E%3Ccircle cx='300' cy='300' r='270'/%3E%3Ccircle cx='300' cy='300' r='232'/%3E%3Ccircle cx='300' cy='300' r='176'/%3E%3Ccircle cx='300' cy='300' r='128'/%3E%3Ccircle cx='300' cy='300' r='90'/%3E%3Cg fill='rgba(255,226,170,.16)' stroke='none'%3E%3Cpath d='M370.0 300.0L325.3 305.8L325.3 294.2ZM363.1 330.4L320.3 316.2L325.3 305.8ZM343.6 354.7L311.3 323.4L320.3 316.2ZM315.6 368.2L300.0 326.0L311.3 323.4ZM284.4 368.2L288.7 323.4L300.0 326.0ZM256.4 354.7L279.7 316.2L288.7 323.4ZM236.9 330.4L274.7 305.8L279.7 316.2ZM230.0 300.0L274.7 294.2L274.7 305.8ZM236.9 269.6L279.7 283.8L274.7 294.2ZM256.4 245.3L288.7 276.6L279.7 283.8ZM284.4 231.8L300.0 274.0L288.7 276.6ZM315.6 231.8L311.3 276.6L300.0 274.0ZM343.6 245.3L320.3 283.8L311.3 276.6ZM363.1 269.6L325.3 294.2L320.3 283.8Z'/%3E%3Ccircle cx='450.0' cy='300.0' r='4'/%3E%3Ccircle cx='448.2' cy='323.5' r='4'/%3E%3Ccircle cx='442.7' cy='346.4' r='4'/%3E%3Ccircle cx='433.7' cy='368.1' r='4'/%3E%3Ccircle cx='421.4' cy='388.2' r='4'/%3E%3Ccircle cx='406.1' cy='406.1' r='4'/%3E%3Ccircle cx='388.2' cy='421.4' r='4'/%3E%3Ccircle cx='368.1' cy='433.7' r='4'/%3E%3Ccircle cx='346.4' cy='442.7' r='4'/%3E%3Ccircle cx='323.5' cy='448.2' r='4'/%3E%3Ccircle cx='300.0' cy='450.0' r='4'/%3E%3Ccircle cx='276.5' cy='448.2' r='4'/%3E%3Ccircle cx='253.6' cy='442.7' r='4'/%3E%3Ccircle cx='231.9' cy='433.7' r='4'/%3E%3Ccircle cx='211.8' cy='421.4' r='4'/%3E%3Ccircle cx='193.9' cy='406.1' r='4'/%3E%3Ccircle cx='178.6' cy='388.2' r='4'/%3E%3Ccircle cx='166.3' cy='368.1' r='4'/%3E%3Ccircle cx='157.3' cy='346.4' r='4'/%3E%3Ccircle cx='151.8' cy='323.5' r='4'/%3E%3Ccircle cx='150.0' cy='300.0' r='4'/%3E%3Ccircle cx='151.8' cy='276.5' r='4'/%3E%3Ccircle cx='157.3' cy='253.6' r='4'/%3E%3Ccircle cx='166.3' cy='231.9' r='4'/%3E%3Ccircle cx='178.6' cy='211.8' r='4'/%3E%3Ccircle cx='193.9' cy='193.9' r='4'/%3E%3Ccircle cx='211.8' cy='178.6' r='4'/%3E%3Ccircle cx='231.9' cy='166.3' r='4'/%3E%3Ccircle cx='253.6' cy='157.3' r='4'/%3E%3Ccircle cx='276.5' cy='151.8' r='4'/%3E%3Ccircle cx='300.0' cy='150.0' r='4'/%3E%3Ccircle cx='323.5' cy='151.8' r='4'/%3E%3Ccircle cx='346.4' cy='157.3' r='4'/%3E%3Ccircle cx='368.1' cy='166.3' r='4'/%3E%3Ccircle cx='388.2' cy='178.6' r='4'/%3E%3Ccircle cx='406.1' cy='193.9' r='4'/%3E%3Ccircle cx='421.4' cy='211.8' r='4'/%3E%3Ccircle cx='433.7' cy='231.9' r='4'/%3E%3Ccircle cx='442.7' cy='253.6' r='4'/%3E%3Ccircle cx='448.2' cy='276.5' r='4'/%3E%3Cpath transform='translate(505.0 300.0) rotate(90.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(492.6 370.1) rotate(110.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(457.0 431.8) rotate(130.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(402.5 477.5) rotate(150.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(335.6 501.9) rotate(170.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(264.4 501.9) rotate(190.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(197.5 477.5) rotate(210.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(143.0 431.8) rotate(230.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(107.4 370.1) rotate(250.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(95.0 300.0) rotate(270.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(107.4 229.9) rotate(290.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(143.0 168.2) rotate(310.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(197.5 122.5) rotate(330.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(264.4 98.1) rotate(350.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(335.6 98.1) rotate(370.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(402.5 122.5) rotate(390.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(457.0 168.2) rotate(410.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(492.6 229.9) rotate(430.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(550.0 300.0) rotate(90.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(547.9 332.6) rotate(97.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(541.5 364.7) rotate(105.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(531.0 395.7) rotate(112.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(516.5 425.0) rotate(120.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(498.3 452.2) rotate(127.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(476.8 476.8) rotate(135.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(452.2 498.3) rotate(142.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(425.0 516.5) rotate(150.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(395.7 531.0) rotate(157.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(364.7 541.5) rotate(165.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(332.6 547.9) rotate(172.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(300.0 550.0) rotate(180.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(267.4 547.9) rotate(187.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(235.3 541.5) rotate(195.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(204.3 531.0) rotate(202.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(175.0 516.5) rotate(210.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(147.8 498.3) rotate(217.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(123.2 476.8) rotate(225.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(101.7 452.2) rotate(232.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(83.5 425.0) rotate(240.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(69.0 395.7) rotate(247.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(58.5 364.7) rotate(255.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(52.1 332.6) rotate(262.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(50.0 300.0) rotate(270.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(52.1 267.4) rotate(277.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(58.5 235.3) rotate(285.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(69.0 204.3) rotate(292.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(83.5 175.0) rotate(300.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(101.7 147.8) rotate(307.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(123.2 123.2) rotate(315.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(147.8 101.7) rotate(322.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(175.0 83.5) rotate(330.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(204.3 69.0) rotate(337.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(235.3 58.5) rotate(345.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(267.4 52.1) rotate(352.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(300.0 50.0) rotate(360.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(332.6 52.1) rotate(367.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(364.7 58.5) rotate(375.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(395.7 69.0) rotate(382.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(425.0 83.5) rotate(390.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(452.2 101.7) rotate(397.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(476.8 123.2) rotate(405.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(498.3 147.8) rotate(412.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(516.5 175.0) rotate(420.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(531.0 204.3) rotate(427.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(541.5 235.3) rotate(435.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(547.9 267.4) rotate(442.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3C/g%3E%3Ccircle cx='300' cy='300' r='160' stroke-dasharray='2 10'/%3E%3C/svg%3E") no-repeat center/contain;z-index:-1;pointer-events:none}
-  @media (max-width:760px){ .mam-wrap::before{top:130px;width:520px} }
-  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M1 13V1h12v9H5V5h4' fill='none' stroke='rgba(233,161,27,.85)' stroke-width='1.8' stroke-linecap='square'/%3E%3Cpath d='M15 1v12h12V4h-8v5h4' fill='none' stroke='rgba(233,161,27,.85)' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") repeat-x center/28px 14px}
-  .mam-wrap svg{filter:drop-shadow(0 18px 28px rgba(0,0,0,.35))}
-  .nut-chinh{background:var(--lua);color:#2B1B12;box-shadow:0 4px 0 rgba(0,0,0,.2)}
-  .nut-chinh:hover{background:#F4B840}
-  .khau-hieu{background:var(--ot);color:#fff;border:2px dashed rgba(255,255,255,.55)}
-  .hero .ba-tu{color:#FFD98A}
-
-  /* Đổi màu nét các bát, đĩa vẽ sẵn: men lam (A) hoặc nâu gốm (B) */
-  svg [stroke="#1D3A8A" i]{stroke:var(--bat)}
-  svg [fill="#1D3A8A" i]{fill:var(--bat)}
-  .gia-tri svg [stroke="#1D3A8A" i]{stroke:var(--go)}
-
-  /* Biểu tượng bát cơm + đôi đũa trên mỗi tiêu đề phần */
-  .phan h2::before{content:"";display:block;width:84px;height:30px;margin:0 0 12px;background:var(--ot);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 44'%3E%3Cpath d='M2 30h28' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M36 22h48a24 19 0 0 1-48 0z'/%3E%3Cpath d='M40 19a20 13 0 0 1 40 0z'/%3E%3Cpath d='M51 41h18v3H51z'/%3E%3Cpath d='M90 26h28M90 33h28' stroke='black' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='12' r='1.6' fill='white'/%3E%3C/svg%3E") no-repeat left center/contain;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 44'%3E%3Cpath d='M2 30h28' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M36 22h48a24 19 0 0 1-48 0z'/%3E%3Cpath d='M40 19a20 13 0 0 1 40 0z'/%3E%3Cpath d='M51 41h18v3H51z'/%3E%3Cpath d='M90 26h28M90 33h28' stroke='black' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='12' r='1.6' fill='white'/%3E%3C/svg%3E") no-repeat left center/contain}
-  .tro-choi h2::before,.video h2::before,.khao-sat .hop h2::before{background:var(--lua)}
-
-  /* Nhịp màu các phần: giấy, rơm, rau, đỏ gạch… */
-  section.phan{position:relative}
-  #vi-sao{background:var(--su-trang)}
-  .ba-cung,:root[data-theme="dark"] .ba-cung{background:var(--rom)}
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .ba-cung{background:var(--rom)} }
-  .tro-choi{background:var(--tro-choi) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='rgba(255,230,190,.07)' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M18 40h40a20 20 0 0 1-40 0z'/%3E%3Cpath d='M30 66h16'/%3E%3Cpath d='M66 18l22 40M74 16l22 40'/%3E%3Cpath d='M110 110q20-24 40 0q-20 24-40 0z M110 110h40'/%3E%3Ccircle cx='40' cy='128' r='14'/%3E%3Ccircle cx='40' cy='128' r='6'/%3E%3C/svg%3E")}
-  .loi-hua{background:var(--su-trang)}
-  .thuc-don{background:var(--rau-nhat);--c-dam:var(--ot);--c-beo:var(--lua);--c-bot:var(--la)}
-  .bai-viet{background:var(--lam-nhat)}
-  #hoat-dong{background:var(--rau-nhat)}
-  .video,:root[data-theme="dark"] .video{background:var(--video) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='rgba(255,230,190,.07)' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M18 40h40a20 20 0 0 1-40 0z'/%3E%3Cpath d='M30 66h16'/%3E%3Cpath d='M66 18l22 40M74 16l22 40'/%3E%3Cpath d='M110 110q20-24 40 0q-20 24-40 0z M110 110h40'/%3E%3Ccircle cx='40' cy='128' r='14'/%3E%3Ccircle cx='40' cy='128' r='6'/%3E%3C/svg%3E")}
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .video{background:var(--video)} }
-
-  /* Thẻ, viền, nút */
-  .the-3cung{border-color:var(--go);border-width:2px;box-shadow:6px 6px 0 var(--lua)}
-  .the-3cung ul{border-top-color:var(--go)}
-  .the-3cung ul a{color:var(--ot)}
-  .the-3cung .bieu-tuong{width:64px;height:64px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--rom);border:3px solid var(--lua)}
-  .o-tro-ly{background:var(--rau-nhat);border:2px dashed var(--la)}
-  .o-tro-ly .nut{background:var(--la)}
-  .the-cam-ket{background:var(--men-lam) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='rgba(255,230,190,.07)' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M18 40h40a20 20 0 0 1-40 0z'/%3E%3Cpath d='M30 66h16'/%3E%3Cpath d='M66 18l22 40M74 16l22 40'/%3E%3Cpath d='M110 110q20-24 40 0q-20 24-40 0z M110 110h40'/%3E%3Ccircle cx='40' cy='128' r='14'/%3E%3Ccircle cx='40' cy='128' r='6'/%3E%3C/svg%3E")}
-  .info{background:var(--men-lam) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='rgba(255,226,170,.16)' stroke-width='3'%3E%3Ccircle cx='300' cy='300' r='292'/%3E%3Ccircle cx='300' cy='300' r='270'/%3E%3Ccircle cx='300' cy='300' r='232'/%3E%3Ccircle cx='300' cy='300' r='176'/%3E%3Ccircle cx='300' cy='300' r='128'/%3E%3Ccircle cx='300' cy='300' r='90'/%3E%3Cg fill='rgba(255,226,170,.16)' stroke='none'%3E%3Cpath d='M370.0 300.0L325.3 305.8L325.3 294.2ZM363.1 330.4L320.3 316.2L325.3 305.8ZM343.6 354.7L311.3 323.4L320.3 316.2ZM315.6 368.2L300.0 326.0L311.3 323.4ZM284.4 368.2L288.7 323.4L300.0 326.0ZM256.4 354.7L279.7 316.2L288.7 323.4ZM236.9 330.4L274.7 305.8L279.7 316.2ZM230.0 300.0L274.7 294.2L274.7 305.8ZM236.9 269.6L279.7 283.8L274.7 294.2ZM256.4 245.3L288.7 276.6L279.7 283.8ZM284.4 231.8L300.0 274.0L288.7 276.6ZM315.6 231.8L311.3 276.6L300.0 274.0ZM343.6 245.3L320.3 283.8L311.3 276.6ZM363.1 269.6L325.3 294.2L320.3 283.8Z'/%3E%3Ccircle cx='450.0' cy='300.0' r='4'/%3E%3Ccircle cx='448.2' cy='323.5' r='4'/%3E%3Ccircle cx='442.7' cy='346.4' r='4'/%3E%3Ccircle cx='433.7' cy='368.1' r='4'/%3E%3Ccircle cx='421.4' cy='388.2' r='4'/%3E%3Ccircle cx='406.1' cy='406.1' r='4'/%3E%3Ccircle cx='388.2' cy='421.4' r='4'/%3E%3Ccircle cx='368.1' cy='433.7' r='4'/%3E%3Ccircle cx='346.4' cy='442.7' r='4'/%3E%3Ccircle cx='323.5' cy='448.2' r='4'/%3E%3Ccircle cx='300.0' cy='450.0' r='4'/%3E%3Ccircle cx='276.5' cy='448.2' r='4'/%3E%3Ccircle cx='253.6' cy='442.7' r='4'/%3E%3Ccircle cx='231.9' cy='433.7' r='4'/%3E%3Ccircle cx='211.8' cy='421.4' r='4'/%3E%3Ccircle cx='193.9' cy='406.1' r='4'/%3E%3Ccircle cx='178.6' cy='388.2' r='4'/%3E%3Ccircle cx='166.3' cy='368.1' r='4'/%3E%3Ccircle cx='157.3' cy='346.4' r='4'/%3E%3Ccircle cx='151.8' cy='323.5' r='4'/%3E%3Ccircle cx='150.0' cy='300.0' r='4'/%3E%3Ccircle cx='151.8' cy='276.5' r='4'/%3E%3Ccircle cx='157.3' cy='253.6' r='4'/%3E%3Ccircle cx='166.3' cy='231.9' r='4'/%3E%3Ccircle cx='178.6' cy='211.8' r='4'/%3E%3Ccircle cx='193.9' cy='193.9' r='4'/%3E%3Ccircle cx='211.8' cy='178.6' r='4'/%3E%3Ccircle cx='231.9' cy='166.3' r='4'/%3E%3Ccircle cx='253.6' cy='157.3' r='4'/%3E%3Ccircle cx='276.5' cy='151.8' r='4'/%3E%3Ccircle cx='300.0' cy='150.0' r='4'/%3E%3Ccircle cx='323.5' cy='151.8' r='4'/%3E%3Ccircle cx='346.4' cy='157.3' r='4'/%3E%3Ccircle cx='368.1' cy='166.3' r='4'/%3E%3Ccircle cx='388.2' cy='178.6' r='4'/%3E%3Ccircle cx='406.1' cy='193.9' r='4'/%3E%3Ccircle cx='421.4' cy='211.8' r='4'/%3E%3Ccircle cx='433.7' cy='231.9' r='4'/%3E%3Ccircle cx='442.7' cy='253.6' r='4'/%3E%3Ccircle cx='448.2' cy='276.5' r='4'/%3E%3Cpath transform='translate(505.0 300.0) rotate(90.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(492.6 370.1) rotate(110.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(457.0 431.8) rotate(130.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(402.5 477.5) rotate(150.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(335.6 501.9) rotate(170.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(264.4 501.9) rotate(190.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(197.5 477.5) rotate(210.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(143.0 431.8) rotate(230.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(107.4 370.1) rotate(250.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(95.0 300.0) rotate(270.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(107.4 229.9) rotate(290.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(143.0 168.2) rotate(310.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(197.5 122.5) rotate(330.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(264.4 98.1) rotate(350.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(335.6 98.1) rotate(370.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(402.5 122.5) rotate(390.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(457.0 168.2) rotate(410.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(492.6 229.9) rotate(430.0)' d='M-16 4 Q-4 -6 10 -2 L18 -8 L14 2 Q2 8 -16 4Z'/%3E%3Cpath transform='translate(550.0 300.0) rotate(90.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(547.9 332.6) rotate(97.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(541.5 364.7) rotate(105.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(531.0 395.7) rotate(112.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(516.5 425.0) rotate(120.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(498.3 452.2) rotate(127.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(476.8 476.8) rotate(135.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(452.2 498.3) rotate(142.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(425.0 516.5) rotate(150.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(395.7 531.0) rotate(157.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(364.7 541.5) rotate(165.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(332.6 547.9) rotate(172.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(300.0 550.0) rotate(180.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(267.4 547.9) rotate(187.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(235.3 541.5) rotate(195.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(204.3 531.0) rotate(202.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(175.0 516.5) rotate(210.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(147.8 498.3) rotate(217.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(123.2 476.8) rotate(225.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(101.7 452.2) rotate(232.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(83.5 425.0) rotate(240.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(69.0 395.7) rotate(247.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(58.5 364.7) rotate(255.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(52.1 332.6) rotate(262.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(50.0 300.0) rotate(270.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(52.1 267.4) rotate(277.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(58.5 235.3) rotate(285.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(69.0 204.3) rotate(292.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(83.5 175.0) rotate(300.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(101.7 147.8) rotate(307.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(123.2 123.2) rotate(315.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(147.8 101.7) rotate(322.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(175.0 83.5) rotate(330.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(204.3 69.0) rotate(337.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(235.3 58.5) rotate(345.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(267.4 52.1) rotate(352.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(300.0 50.0) rotate(360.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(332.6 52.1) rotate(367.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(364.7 58.5) rotate(375.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(395.7 69.0) rotate(382.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(425.0 83.5) rotate(390.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(452.2 101.7) rotate(397.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(476.8 123.2) rotate(405.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(498.3 147.8) rotate(412.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(516.5 175.0) rotate(420.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(531.0 204.3) rotate(427.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(541.5 235.3) rotate(435.0)' d='M-6 5 L0 -6 L6 5Z'/%3E%3Cpath transform='translate(547.9 267.4) rotate(442.5)' d='M-6 5 L0 -6 L6 5Z'/%3E%3C/g%3E%3Ccircle cx='300' cy='300' r='160' stroke-dasharray='2 10'/%3E%3C/svg%3E") no-repeat 120% -40%/520px}
-  .info::after{display:none}
-  .bi-quyet li::before{color:var(--men-lam)}
-  .the-bai{box-shadow:0 10px 24px rgba(60,30,10,.12);border-bottom:5px solid var(--lua)}
-  .the-bai:hover{box-shadow:0 16px 32px rgba(60,30,10,.2)}
-  .the-bai .doc{color:var(--ot)}
-  .the-bai.sap-dang{border-color:var(--go)}
-  .loc-bai button{border-color:var(--go)}
-  .loc-bai button[aria-pressed="true"]{background:var(--ot);border-color:var(--ot)}
-  article.bai.chuyen-gia{border-color:var(--lua)}
-  .chuyen-gia .noi-bat div{background:var(--rom)}
-  .chuyen-gia .noi-bat b{color:var(--ot)}
-  .bai details summary,.doc-bai .dong-bai button{background:var(--ot)}
-  .bai blockquote{border-left-color:var(--ot);font-family:"Playfair Display",Georgia,serif;font-style:italic}
-  .truyen svg{border-color:#2B1B12}
-  .td-dk .nut{background:var(--la)}
-  .td-dk .nut.phu{border-color:var(--la)}
-  .td-dk .nut:hover,.khao-sat .nut-chinh:hover,.lien-he .nut:hover,.the-gui button[type=submit]:hover{background:var(--men-lam-dam)}
-  .o-nhap select,.o-nhap input,.o-nhap textarea,.mon select{border-color:var(--vien-o)}
-  .o-nhap select:focus,.o-nhap input:focus,.o-nhap textarea:focus,.mon select:focus{border-color:var(--men-lam)}
-  .ngay-dd{border-top-color:var(--vien-o)}
-  .ngay{border-color:var(--vien-o);border-width:2px}
-  .ngay.hom-nay{border-color:var(--lua);border-width:3px}
-  .kiem-tra li.dat::before,.trang-thai-gui.xong{background:var(--la)}
-  .trang-thai-gui.xong{background:none;color:var(--la)}
-  .the-gui,.khao-sat .hop,.the-ks{border-color:var(--go)}
-  .chon-anh{border-color:var(--go);background:var(--rom)}
-  .the-gui button[type=submit],.khao-sat .nut-chinh,.lien-he .nut{background:var(--ot)}
-  .lien-he{background:var(--rom)}
-  .kenh{background:var(--vien-o)}
-  .kenh a.lien-ket,.hashtag{color:var(--ot)}
-  .luoi-trong{border-color:var(--go)}
-  .anh-the .cam-nhan{color:#2B1B12}
-  .anh-the .ai{color:#6A5444}
-  .nhom-th{background:var(--rom)}
-  .nguoi.gv{background:var(--men-lam)}
-  .anh-chu{background:var(--rom);color:var(--men-lam)}
-
-  /* Trò chơi: mâm gỗ và bát men */
-  .ban-choi{background:radial-gradient(circle,#B98049 0 60%,#8A5A2B 61% 64%,#A8703A 65%)}
-  .o-choi{border-color:var(--bat);box-shadow:inset 0 0 0 6px #F4E2C1}
-  .tro-choi kbd{background:rgba(255,255,255,.18)}
-
-  /* Video */
-  .the-video .man{border:3px solid var(--lua)}
-
-  /* Chân trang: viền hồi văn + dải nón lá, nồi đất, mâm cơm, ấm trà, bó lúa */
-  footer,:root[data-theme="dark"] footer{background:var(--muc-dam,#2B1B12);color:#F3E6D2;padding-top:0}
-  :root[data-phoi="b"] footer{--muc-dam:#1F2A1C}
-  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) footer{background:#1A100A;color:#F3E6D2} }
-  footer::before{margin-bottom:26px}
-  footer::after{content:"";display:block;max-width:640px;height:90px;margin:34px auto 0;padding:0 20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 90' fill='none' stroke='%23E9A11B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 70 L70 22 L120 70 Z'/%3E%3Cpath d='M30 70 Q70 80 110 70'/%3E%3Cpath d='M45 56h50 M58 43h24'/%3E%3Cpath d='M160 52 q0 26 40 26 q40 0 40-26 z'/%3E%3Cpath d='M154 52h92'/%3E%3Cpath d='M176 52 q0-14 24-14 q24 0 24 14'/%3E%3Cpath d='M200 38v-6'/%3E%3Cpath d='M190 26 q4-8 0-14 M210 26 q4-8 0-14'/%3E%3Cellipse cx='330' cy='70' rx='62' ry='10'/%3E%3Cpath d='M290 64 a14 10 0 0 1 28 0 M342 64 a14 10 0 0 1 28 0 M312 56 a18 12 0 0 1 36 0'/%3E%3Cpath d='M370 40 l22 22 M376 38 l22 22'/%3E%3Cpath d='M440 70 q-18-2-18-22 q0-20 30-20 q30 0 30 20 q0 20-18 22 z'/%3E%3Cpath d='M482 46 q16-4 14 12 q-2 8-14 6'/%3E%3Cpath d='M422 44 q-14-2-16-14'/%3E%3Cpath d='M444 28 q8-8 16 0'/%3E%3Cpath d='M560 78 v-50 M560 78 q-14-30-30-44 M560 78 q14-30 30-44 M560 60 q-10-18-26-24 M560 60 q10-18 26-24'/%3E%3Cpath d='M548 22 q12-14 24 0'/%3E%3C/svg%3E") no-repeat center/contain;opacity:.85}
-  :focus-visible{outline-color:var(--lua)}
-
-
-  /* ===== Phần đầu trang theo mẫu Thầy gửi: mâm tre, lá chuối, hoa bưởi ===== */
-  :root[data-phoi="b"] .hero{background:radial-gradient(ellipse 90% 80% at 62% 50%,#45613A 0%,#35512F 50%,#22391F 100%)}
-  .hero{isolation:isolate}
-  .hero .khung{position:relative;z-index:1}
-  .hero::before{content:"";position:absolute;left:0;top:0;width:min(430px,34vw);aspect-ratio:428/267;background:url(anh/la-chuoi.webp) no-repeat left top/contain;z-index:0;pointer-events:none}
-  .hero .khung::after{content:"";position:absolute;left:calc(50% - 50vw);bottom:-50px;width:min(280px,20vw);aspect-ratio:328/232;background:url(anh/hoa-buoi.webp) no-repeat left bottom/contain;pointer-events:none;z-index:-1}
-  #dien-thoai rect:first-child{fill:#26302A}
-  #dien-thoai rect:nth-child(2){fill:#3D5244}
-  .hero h1{color:#FBF0DA}
-  .hero .ba-tu{color:#FBF0DA}
-  .hero .ghi-tay::after{content:"";display:block;width:70%;height:10px;margin:2px 0 0 25%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14'%3E%3Cpath d='M4 10 Q100 0 196 7' fill='none' stroke='%23C8553D' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/100% 100%}
-  .hero .dan{color:#F3E8D2}
-  .mam-wrap svg{max-width:560px;filter:drop-shadow(0 22px 30px rgba(0,0,0,.4))}
-  .mam-wrap::before{width:min(820px,180%)}
-  .dau .logo{position:relative;display:inline-block}
-  .dau .logo::before{content:"";position:absolute;left:8px;top:-5px;width:70px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 16'%3E%3Cpath d='M3 14 L30 3 L57 14' fill='none' stroke='%23C8553D' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
-  @media (max-width:760px){
-    .hero::before{width:180px}
-    .hero .khung::after{display:none}
-    .mam-wrap svg{max-width:360px}
-  }
-</style>
-
 </head>
 <body>
 
@@ -713,9 +550,41 @@
 
     <div class="mam-wrap" id="mam">
       <svg viewBox="0 0 420 420" role="img" aria-labelledby="mam-tieu-de">
-        <title id="mam-tieu-de">Mâm tre bày bữa cơm nhà: cơm trắng, cá kho tộ, canh rau, trứng chiên, rau muống xào, chén nước mắm; có một chiếc điện thoại đặt cạnh mâm</title>
-        <!-- mâm tre với bữa cơm nhà -->
-        <image href="anh/mam-tre.webp" x="0" y="4" width="420" height="408" preserveAspectRatio="xMidYMid meet"/>
+        <title id="mam-tieu-de">Mâm cơm gia đình nhìn từ trên xuống, có một chiếc điện thoại đặt cạnh mâm</title>
+        <!-- mâm gỗ -->
+        <circle cx="210" cy="210" r="178" fill="#8A5A2B"/>
+        <circle cx="210" cy="210" r="166" fill="#A8703A"/>
+        <circle cx="210" cy="210" r="166" fill="none" stroke="#8A5A2B" stroke-width="2" stroke-dasharray="3 9" opacity=".6"/>
+        <!-- đĩa cá giữa mâm -->
+        <ellipse cx="210" cy="205" rx="62" ry="40" fill="#fff"/>
+        <ellipse cx="210" cy="205" rx="62" ry="40" fill="none" stroke="#1D3A8A" stroke-width="4"/>
+        <path d="M168 205 q30 -26 66 0 q-36 26 -66 0z" fill="#D9892E"/>
+        <path d="M234 205 l16 -12 v24z" fill="#D9892E"/>
+        <circle cx="180" cy="202" r="3" fill="#16213E"/>
+        <!-- bát canh -->
+        <circle cx="290" cy="140" r="32" fill="#fff" stroke="#1D3A8A" stroke-width="4"/>
+        <circle cx="290" cy="140" r="23" fill="#8DB84A"/>
+        <path d="M278 134 q8 6 20 0 M280 146 q8 -6 18 2" stroke="#4F7A24" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <!-- đĩa rau muống -->
+        <circle cx="132" cy="140" r="34" fill="#fff" stroke="#1D3A8A" stroke-width="4"/>
+        <path d="M110 140 q22 -18 44 0 M114 128 q18 10 36 -2 M116 152 q16 -8 34 4" stroke="#3E8E3E" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <!-- chén nước mắm -->
+        <circle cx="210" cy="275" r="17" fill="#fff" stroke="#1D3A8A" stroke-width="3"/>
+        <circle cx="210" cy="275" r="11" fill="#C8842B"/>
+        <circle cx="206" cy="272" r="2" fill="#C8342B"/><circle cx="214" cy="277" r="2" fill="#C8342B"/>
+        <!-- 4 bát cơm + đũa -->
+        <defs><g id="bat-com">
+          <circle cx="0" cy="0" r="24" fill="#fff" stroke="#1D3A8A" stroke-width="4"/>
+          <circle cx="0" cy="0" r="16" fill="#F7F4EC"/>
+          <circle cx="-5" cy="-4" r="1.6" fill="#E4DCC8"/><circle cx="4" cy="3" r="1.6" fill="#E4DCC8"/><circle cx="6" cy="-6" r="1.6" fill="#E4DCC8"/>
+          <line x1="30" y1="-18" x2="30" y2="26" stroke="#E9B233" stroke-width="4" stroke-linecap="round"/>
+          <line x1="37" y1="-18" x2="37" y2="26" stroke="#E9B233" stroke-width="4" stroke-linecap="round"/>
+        </g></defs>
+        <use href="#bat-com" transform="translate(88 250)"/>
+        <use href="#bat-com" transform="translate(300 290) rotate(-40)"/>
+        <use href="#bat-com" transform="translate(150 330) rotate(10)"/>
+        <!-- vị trí thứ tư dành cho bạn -->
+        <use href="#bat-com" transform="translate(318 222) rotate(-90)"/>
         <!-- điện thoại -->
         <g id="dien-thoai">
           <rect x="336" y="330" width="46" height="80" rx="9" fill="#16213E" transform="rotate(-18 359 370)"/>
@@ -2087,6 +1956,5 @@ capNhatHua();
   veLuoi(); capNhat();
 })();
 </script>
-
 </body>
 </html>
