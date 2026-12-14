@@ -667,6 +667,42 @@
   }
 </style>
 
+
+<style id="podcast-com-nha">
+  /* ===== PODCAST ===== */
+  .podcast{background:var(--rau-nhat,#E3EBD3)}
+  .the-podcast{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:center;background:var(--the);border:3px solid var(--lua);border-radius:24px;padding:26px;box-shadow:0 18px 40px rgba(31,42,28,.14);max-width:860px;margin:0 auto}
+  .pc-bia{position:relative;width:200px;height:200px}
+  .pc-bia img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:50%;border:6px solid var(--men-lam)}
+  .pc-bia .tai-nghe{position:absolute;right:-6px;bottom:4px;width:62px;height:62px;border-radius:50%;background:var(--lua);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+  .pc-bia .tai-nghe svg{width:34px;height:34px}
+  .pc-nhan{display:inline-block;background:var(--men-lam);color:#fff;font-size:13px;font-weight:700;letter-spacing:.04em;padding:4px 12px;border-radius:999px;margin:0 0 10px}
+  .pc-ten{font-family:"Playfair Display",Georgia,serif;font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 6px}
+  .pc-tac-gia{color:var(--chu-phu);margin:0 0 6px;font-size:16px}
+  .pc-loi{font-style:italic;margin:0 0 18px;font-size:16px;color:var(--chu-phu)}
+  .pc-dieu-khien{display:flex;align-items:center;gap:14px}
+  .pc-phat{flex:none;width:64px;height:64px;border-radius:50%;border:0;background:var(--men-lam);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(47,94,58,.35);transition:transform .15s}
+  .pc-phat:hover{transform:scale(1.06)}
+  .pc-phat svg{width:28px;height:28px}
+  .pc-thanh{flex:1;min-width:0}
+  .pc-thanh input[type=range]{width:100%;accent-color:var(--men-lam);height:6px;cursor:pointer;margin:0}
+  .pc-gio{display:flex;justify-content:space-between;font-size:14px;color:var(--chu-phu);font-variant-numeric:tabular-nums;margin-top:4px}
+  .pc-phu{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .pc-phu button,.pc-phu a{font:inherit;font-size:14px;font-weight:700;color:var(--men-lam);background:transparent;border:2px solid var(--vien-o,#CBD7B8);border-radius:999px;padding:6px 14px;cursor:pointer;text-decoration:none}
+  .pc-phu button:hover,.pc-phu a:hover{border-color:var(--men-lam)}
+  .the-podcast.dang-phat .pc-bia img{animation:pc-xoay 18s linear infinite}
+  @keyframes pc-xoay{to{transform:rotate(360deg)}}
+  @media (max-width:640px){
+    .the-podcast{grid-template-columns:1fr;text-align:center;padding:22px 18px}
+    .pc-bia{width:150px;height:150px;margin:0 auto}
+    .pc-dieu-khien{text-align:left}
+    .pc-phu{justify-content:center}
+  }
+  /* Hộp nghe trong bài viết của Quỳnh Giao */
+  .nghe-bai{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--rau-nhat,#E3EBD3);border-left:5px solid var(--men-lam);border-radius:12px;padding:12px 16px;margin:0 0 20px}
+  .nghe-bai b{font-size:16px}
+  .nghe-bai audio{flex:1;min-width:240px;height:40px}
+</style>
 </head>
 <body>
 
@@ -688,6 +724,7 @@
         <li><a href="#thuc-don">Thực đơn</a></li>
         <li><a href="#thu-thach">Thử thách</a></li>
         <li><a href="#bai-viet">Bài viết</a></li>
+        <li><a href="#podcast">Podcast</a></li>
         <li><a href="#video">Video</a></li>
         <li><a href="#khao-sat">Khảo sát</a></li>
       </ul>
@@ -786,6 +823,7 @@
         <ul>
           <li><a href="#bai-viet">→ Bài viết</a></li>
           <li><a href="#infographic">→ Infographic</a></li>
+          <li><a href="#podcast">→ Podcast “Cơm nhà...”</a></li>
           <li><a href="#video">→ Video “Bữa cơm nhà mình”</a></li>
         </ul>
       </div>
@@ -998,6 +1036,7 @@
         <h3>Cơm nhà...</h3>
         <p class="tac-gia">Huỳnh Quỳnh Giao</p>
         <p class="sa-pa">Đã bao lâu rồi, mình cũng không nhớ, về tới nhà với những mệt mỏi ngoài phố, với những bữa ăn vội, với không gian yên tĩnh đến nặng nề. Đã bao lâu rồi, cuộc sống mình thiếu đi bữa cơm nhà đúng nghĩa.</p>
+        <div class="nghe-bai"><b>🎧 Nghe podcast của chị Quỳnh Giao</b><audio controls preload="none" src="am-thanh/podcast-quynh-giao.mp3"></audio></div>
         <details>
           <summary>Đọc toàn bài</summary>
           <div class="tac-gia-anh">
@@ -1266,6 +1305,44 @@
       <p class="chot tay">Về ăn cơm nhà nhé!</p>
       <p class="nguon">Nguồn số liệu: Hammons &amp; Fiese (2011) [6]; Viện Dinh dưỡng Quốc gia (2025) [8]; JAMA Pediatrics (2026) [9].</p>
     </figure>
+  </div>
+</section>
+
+
+<!-- ===== PODCAST ===== -->
+<section class="phan podcast" id="podcast">
+  <div class="khung">
+    <a class="nhan-tru-cot" href="#ba-cung">Trụ cột: Cùng ăn – Cùng trò chuyện</a>
+    <h2>Podcast: Nghe kể chuyện cơm nhà</h2>
+    <p class="mo-dau">Đeo tai nghe, nhắm mắt lại và nghe một người đi xa kể về những bữa cơm nhà.</p>
+    <div class="the-podcast" id="the-podcast">
+      <div class="pc-bia">
+        <img src="anh/quynh-giao.jpg" alt="Huỳnh Quỳnh Giao" loading="lazy">
+        <span class="tai-nghe" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#1F2A1C" stroke-width="2.2" stroke-linecap="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></span>
+      </div>
+      <div>
+        <p class="pc-nhan">PODCAST · TẬP 1</p>
+        <h3 class="pc-ten">Cơm nhà...</h3>
+        <p class="pc-tac-gia">Huỳnh Quỳnh Giao, sinh viên Khoa Ngữ văn, Trường ĐH Sư phạm TP. Hồ Chí Minh</p>
+        <p class="pc-loi">“Đã bao lâu rồi, cuộc sống mình thiếu đi bữa cơm nhà đúng nghĩa.”</p>
+        <audio id="pc-audio" preload="metadata" src="am-thanh/podcast-quynh-giao.mp3"></audio>
+        <div class="pc-dieu-khien">
+          <button type="button" class="pc-phat" id="pc-phat" aria-label="Phát podcast">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path id="pc-icon" d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="pc-thanh">
+            <input type="range" id="pc-tien-do" min="0" max="276" step="1" value="0" aria-label="Vị trí đang nghe">
+            <div class="pc-gio"><span id="pc-hien-tai">0:00</span><span id="pc-tong">4:36</span></div>
+          </div>
+        </div>
+        <div class="pc-phu">
+          <button type="button" id="pc-lui">« 10 giây</button>
+          <button type="button" id="pc-toi">10 giây »</button>
+          <button type="button" id="pc-toc-do">Tốc độ 1×</button>
+          <a href="am-thanh/podcast-quynh-giao.mp3" download>Tải về (3,3 MB)</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -2088,5 +2165,27 @@ capNhatHua();
 })();
 </script>
 
+
+<script>
+// ===== PODCAST =====
+(function () {
+  const a = document.getElementById("pc-audio"); if (!a) return;
+  const the = document.getElementById("the-podcast"), nut = document.getElementById("pc-phat");
+  const icon = document.getElementById("pc-icon"), td = document.getElementById("pc-tien-do");
+  const ht = document.getElementById("pc-hien-tai"), tong = document.getElementById("pc-tong");
+  const tocDo = document.getElementById("pc-toc-do"), MUC = [1, 1.25, 1.5, 0.75];
+  const gio = s => { s = Math.floor(s || 0); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+  nut.onclick = () => a.paused ? a.play() : a.pause();
+  a.onplay = () => { icon.setAttribute("d", "M7 5h4v14H7zM13 5h4v14h-4z"); nut.setAttribute("aria-label", "Tạm dừng"); the.classList.add("dang-phat");
+    document.querySelectorAll("audio").forEach(x => x !== a && x.pause()); };
+  a.onpause = () => { icon.setAttribute("d", "M8 5v14l11-7z"); nut.setAttribute("aria-label", "Phát podcast"); the.classList.remove("dang-phat"); };
+  a.onloadedmetadata = () => { td.max = Math.floor(a.duration); tong.textContent = gio(a.duration); };
+  a.ontimeupdate = () => { td.value = Math.floor(a.currentTime); ht.textContent = gio(a.currentTime); };
+  td.oninput = () => { a.currentTime = +td.value; };
+  document.getElementById("pc-lui").onclick = () => a.currentTime = Math.max(0, a.currentTime - 10);
+  document.getElementById("pc-toi").onclick = () => a.currentTime = Math.min(a.duration || 0, a.currentTime + 10);
+  tocDo.onclick = () => { const i = (MUC.indexOf(a.playbackRate) + 1) % MUC.length; a.playbackRate = MUC[i]; tocDo.textContent = "Tốc độ " + MUC[i] + "×"; };
+})();
+</script>
 </body>
 </html>
