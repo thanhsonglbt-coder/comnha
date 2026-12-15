@@ -957,7 +957,7 @@
         <label class="dong-y"><input type="checkbox" id="dong-y">Em và gia đình đồng ý cho đăng ảnh này lên trang comnha.io.vn.</label>
         <button class="nut" type="submit" id="nut-gui">Gửi ảnh</button>
         <p class="trang-thai-gui" id="trang-thai-gui" aria-live="polite"></p>
-        <p class="ghi-chu-duyet">Ảnh sẽ xuất hiện ở Góc bếp nhà mình sau khi Quỳnh Anh – Thảo My duyệt.</p>
+        <p class="ghi-chu-duyet">Ảnh sẽ xuất hiện ở Góc bếp nhà mình sau khi Quản trị duyệt.</p>
       </form>
     </div>
 
@@ -1555,7 +1555,7 @@ formGui.addEventListener("submit", async e => {
     const r = await fetch(`https://api.cloudinary.com/v1_1/${CL.cloudName}/image/upload`, { method: "POST", body: fd });
     if (!r.ok) throw new Error(r.status);
     formGui.reset(); oChon.classList.remove("co-anh"); demChu.textContent = "0/150";
-    baoTT("Đã gửi ảnh. Cảm ơn bạn! Ảnh đang chờ Quỳnh Anh – Thảo My duyệt, sẽ hiện lên Góc bếp ngay sau khi duyệt.", "xong");
+    baoTT("Đã gửi ảnh. Cảm ơn bạn! Ảnh đang chờ Quản trị duyệt, sẽ hiện lên Góc bếp ngay sau khi duyệt.", "xong");
   } catch (err) {
     baoTT("Chưa gửi được ảnh. Kiểm tra kết nối mạng rồi bấm Gửi ảnh lần nữa.", "loi");
   } finally { nutGui.disabled = false; }
